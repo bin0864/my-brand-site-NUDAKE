@@ -186,3 +186,51 @@
 /* Preserve the complete NEWJEANS cake silhouette at every responsive size. */
 .project-card:nth-child(3) .project-photo img,
 .accordion-row:nth-child(3) .accordion-body img { object-fit: contain; background: #f1f0ed; }
+
+.hero .cta-button.outline,
+.campaign .cta-button.outline,
+.space .cta-button.outline,
+.hero .cta-button.outline:hover,
+.campaign .cta-button.outline:hover,
+.space .cta-button.outline:hover {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+
+  transition:
+    background-color 0.35s ease,
+    border-color 0.35s ease,
+    color 0.35s ease;
+}
+
+.hero .buttons button,
+.hero .buttons button:hover {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+
+  transition:
+    background-color 0.35s ease,
+    border-color 0.35s ease,
+    color 0.35s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hero .cta-button.outline:hover,
+  .campaign .cta-button.outline:hover,
+  .space .cta-button.outline:hover,
+  .hero .buttons button:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    border-color: transparent;
+  }
+}
+
+.hero .cta-button.outline:active,
+.campaign .cta-button.outline:active,
+.space .cta-button.outline:active,
+.hero .buttons button:active {
+  background-color: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  border-color: transparent;
+}
