@@ -1,0 +1,191 @@
+{
+  "hero": {
+    "eyebrow": "NUDAKE / BRAND WORLD",
+    "title": "MAKE NEW FANTASY",
+    "desc": "WHERE FASHION AND ART MEET DESSERT",
+    "button": "DISCOVER ARCHIVE",
+    "slides": [
+      {
+        "name": "PEAK"
+      },
+      {
+        "name": "SAINT HONORÉ NOIR"
+      },
+      {
+        "name": "NU BRÛLÉE"
+      }
+    ]
+  },
+  "about": {
+    "label": "02 / ABOUT NUDAKE",
+    "title": "DESSERT\nREIMAGINED",
+    "button": "OUR STORY",
+    "values": [
+      {
+        "name": "FORM",
+        "desc": "芸術的な視点で再解釈したフォルム"
+      },
+      {
+        "name": "FLAVOR",
+        "desc": "新たな組み合わせから生まれる味わい"
+      },
+      {
+        "name": "SPACE",
+        "desc": "オブジェとデザートが調和する空間"
+      }
+    ],
+    "subtitle": "デザートの新たな可能性を\n発見する",
+    "desc": "NUDAKEはファッションとアートから着想を得て、新しい形と味わいのデザートを提案し、日常に新鮮な驚きと楽しさを届けます。"
+  },
+  "dessert": {
+    "label": "03 / SIGNATURE DESSERT",
+    "title": "DESSERT AS AN OBJECT",
+    "button": "VIEW ALL DESSERTS",
+    "items": [
+      {
+        "name": "PEAK",
+        "desc": "イカ墨のペストリーに濃厚な抹茶クリーム"
+      },
+      {
+        "name": "PASTRY OBJECT",
+        "desc": "独創的なフォルムに再解釈したペストリー"
+      },
+      {
+        "name": "TOMATO",
+        "desc": "イチゴとトマトが調和するゼリー"
+      },
+      {
+        "name": "PLAYFUL BITE",
+        "desc": "身近な食べ物から着想を得たデザート"
+      }
+    ],
+    "desc": "身近な素材を新しい形と味わいで表現したデザートコレクション"
+  },
+  "campaign": {
+    "title": "BEYOND THE ORDINARY",
+    "projects": "VIEW PROJECTS",
+    "tea": "EXPLORE TEAHOUSE",
+    "tag": "NEW · DIFFERENT · CAKE",
+    "brand": "MAKE NEW FANTASY",
+    "desc": "日常の何気ないひとときを、新しい感覚で"
+  },
+  "tea": {
+    "label": "04 / NUDAKE TEAHOUSE",
+    "tagline": "AN EXHIBITION OF TASTE",
+    "prompt": "SELECT AN EXPERIENCE / 01—03",
+    "items": [
+      {
+        "tab": "SCENT",
+        "caption": "NUDAKE TEAHOUSE / SCENTED TEA DISPLAY",
+        "label": "01 / SCENTED TEA",
+        "title": "THE SCENT\nOF AN IMAGE",
+        "subtitle": "イメージから着想を得たティーコレクション",
+        "desc": "想像の情景を香りで表現したセンティッドティーと、新しいデザートのペアリングをお楽しみください。"
+      },
+      {
+        "tab": "COLLECTION",
+        "caption": "NUDAKE TEAHOUSE / TEA COLLECTION",
+        "label": "02 / TEA COLLECTION",
+        "title": "A PALETTE\nOF TASTE",
+        "subtitle": "色と香りで彩るティーコレクション",
+        "desc": "一杯のお茶に広がる色と香りをたどり、自分の好みに合う新しい味わいを見つけてください。"
+      },
+      {
+        "tab": "LOUNGE",
+        "caption": "NUDAKE TEAHOUSE / TEAHOUSE LOUNGE",
+        "label": "03 / TEA LOUNGE",
+        "title": "A NEW\nTEA RITUAL",
+        "subtitle": "ティータイムが一つの展覧会になる",
+        "desc": "香りとデザート、空間の体験が調和し、日常のティータイムを新たな感覚のひとときへと導きます。"
+      }
+    ]
+  },
+  "space": {
+    "label": "05 / SPACE & PROJECTS",
+    "title": "A WORLD TO WALK INTO",
+    "items": [
+      {
+        "label": "01 / NUDAKE SPACE",
+        "title": "A NEW\nPERSPECTIVE",
+        "button": "EXPLORE SPACE",
+        "desc": "感性豊かなオブジェと空間演出が調和し、デザートを楽しむ新しいスタイルを提案します。"
+      },
+      {
+        "label": "02 / CREATIVE PROJECT",
+        "title": "THE ART OF\nSURPRISE",
+        "button": "SEE PROJECTS",
+        "desc": "ファッションや音楽など多様な分野とのコラボレーションを通じて、NUDAKEならではのデザートと展覧会を紹介します。"
+      }
+    ],
+    "desc": "NUDAKEの空間とプロジェクトを通じて、デザートを超えた体験をお楽しみください"
+  },
+  "projects": {
+    "label": "06 / CREATIVE PROJECTS · SELECTED ARCHIVE",
+    "title": "PROJECT ARCHIVE",
+    "button": "EXPLORE ALL PROJECTS",
+    "closing": "NUDAKE / SELECTED PROJECTS",
+    "items": [
+      {
+        "name": "HAT SHOP",
+        "year": "2018",
+        "category": "EXHIBITION",
+        "desc": "帽子のフォルムを再解釈したシークレット展示"
+      },
+      {
+        "name": "BIRTH CAKE",
+        "year": "2023",
+        "category": "DESSERT",
+        "desc": "食べられるチョコレートキャンドルをのせたケーキ"
+      },
+      {
+        "name": "NEWJEANS COLLAB",
+        "year": "2022",
+        "category": "COLLABORATION",
+        "desc": "ウサギのキャラクターをデザートで表現したOMGプロジェクト"
+      },
+      {
+        "name": "JENNIE COLLAB",
+        "year": "2024",
+        "category": "COLLABORATION",
+        "desc": "ファッションと音楽の感性を込めたデザートコレクション"
+      }
+    ]
+  },
+  "footer": {
+    "title": "STAY IN THE FANTASY",
+    "slogan": "MAKE NEW FANTASY",
+    "copy": "© NUDAKE",
+    "menus": [
+      "店舗案内",
+      "カスタマーサービス",
+      "ソーシャルメディア"
+    ],
+    "email": "メールアドレス",
+    "subscribe": "登録する",
+    "address": "IICOMBINED Co., Ltd. | ソウル特別市 城東区 トゥクソム路433",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "demo": "ポートフォリオ用のフォームです。メールは送信されません。"
+  },
+  "common": {
+    "prev": "前のスライド",
+    "next": "次のスライド",
+    "pause": "一時停止",
+    "play": "再生",
+    "open": "メニューを開く",
+    "close": "メニューを閉じる",
+    "skip": "本文へ移動",
+    "slide": "スライド {{num}}"
+  },
+  "header": {
+    "menus": [
+      "ホーム",
+      "NUDAKEについて",
+      "シグネチャーデザート",
+      "ティーハウス",
+      "空間とプロジェクト",
+      "プロジェクトアーカイブ"
+    ],
+    "language": "日本語"
+  }
+}

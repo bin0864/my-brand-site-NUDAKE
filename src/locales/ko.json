@@ -1,0 +1,191 @@
+{
+  "hero": {
+    "eyebrow": "NUDAKE / BRAND WORLD",
+    "title": "MAKE NEW FANTASY",
+    "desc": "WHERE FASHION AND ART MEET DESSERT",
+    "button": "DISCOVER ARCHIVE",
+    "slides": [
+      {
+        "name": "PEAK"
+      },
+      {
+        "name": "SAINT HONORÉ NOIR"
+      },
+      {
+        "name": "NU BRÛLÉE"
+      }
+    ]
+  },
+  "about": {
+    "label": "02 / ABOUT NUDAKE",
+    "title": "DESSERT\nREIMAGINED",
+    "button": "OUR STORY",
+    "values": [
+      {
+        "name": "FORM",
+        "desc": "예술적 시선으로 재해석한 형태"
+      },
+      {
+        "name": "FLAVOR",
+        "desc": "새로운 조합으로 완성한 맛"
+      },
+      {
+        "name": "SPACE",
+        "desc": "오브제와 디저트가 어우러진 공간"
+      }
+    ],
+    "subtitle": "디저트의 새로운 가능성을\n발견하다",
+    "desc": "누데이크는 패션과 예술에서 영감을 받아\n새로운 형태와 맛의 디저트를 선보이며\n익숙한 일상에 낯선 즐거움을 더합니다."
+  },
+  "dessert": {
+    "label": "03 / SIGNATURE DESSERT",
+    "title": "DESSERT AS AN OBJECT",
+    "button": "VIEW ALL DESSERTS",
+    "items": [
+      {
+        "name": "PEAK",
+        "desc": "먹물 페이스트리 속 깊은 말차 크림"
+      },
+      {
+        "name": "PASTRY OBJECT",
+        "desc": "독특한 형태로 재해석한 페이스트리"
+      },
+      {
+        "name": "TOMATO",
+        "desc": "딸기와 토마토가 어우러진 젤리"
+      },
+      {
+        "name": "PLAYFUL BITE",
+        "desc": "익숙한 음식에서 영감을 얻은 디저트"
+      }
+    ],
+    "desc": "익숙한 재료를 새로운 형태와 맛으로 풀어낸 디저트 컬렉션"
+  },
+  "campaign": {
+    "title": "BEYOND THE ORDINARY",
+    "projects": "VIEW PROJECTS",
+    "tea": "EXPLORE TEAHOUSE",
+    "tag": "NEW · DIFFERENT · CAKE",
+    "brand": "MAKE NEW FANTASY",
+    "desc": "일상 속 익숙한 순간을 새로운 감각으로"
+  },
+  "tea": {
+    "label": "04 / NUDAKE TEAHOUSE",
+    "tagline": "AN EXHIBITION OF TASTE",
+    "prompt": "SELECT AN EXPERIENCE / 01—03",
+    "items": [
+      {
+        "tab": "SCENT",
+        "caption": "NUDAKE TEAHOUSE / SCENTED TEA DISPLAY",
+        "label": "01 / SCENTED TEA",
+        "title": "THE SCENT\nOF AN IMAGE",
+        "subtitle": "이미지에서 영감을 얻은 티 컬렉션",
+        "desc": "상상 속 장면을 향으로 풀어낸 센티드 티와\n새로운 조합의 디저트 페어링을 경험해 보세요."
+      },
+      {
+        "tab": "COLLECTION",
+        "caption": "NUDAKE TEAHOUSE / TEA COLLECTION",
+        "label": "02 / TEA COLLECTION",
+        "title": "A PALETTE\nOF TASTE",
+        "subtitle": "색과 향으로 완성한 티 컬렉션",
+        "desc": "차 한 잔에 담긴 다채로운 색과 향을 따라\n취향에 맞는 새로운 맛을 발견해 보세요."
+      },
+      {
+        "tab": "LOUNGE",
+        "caption": "NUDAKE TEAHOUSE / TEAHOUSE LOUNGE",
+        "label": "03 / TEA LOUNGE",
+        "title": "A NEW\nTEA RITUAL",
+        "subtitle": "티타임이 하나의 전시가 되다",
+        "desc": "향과 디저트, 공간의 경험이 어우러져\n일상의 티타임을 낯선 감각의 새로운 순간으로 확장합니다."
+      }
+    ]
+  },
+  "space": {
+    "label": "05 / SPACE & PROJECTS",
+    "title": "A WORLD TO WALK INTO",
+    "items": [
+      {
+        "label": "01 / NUDAKE SPACE",
+        "title": "A NEW\nPERSPECTIVE",
+        "button": "EXPLORE SPACE",
+        "desc": "감각적인 오브제와 공간 연출이 어우러져\n디저트를 즐기는 새로운 방식을 제안합니다."
+      },
+      {
+        "label": "02 / CREATIVE PROJECT",
+        "title": "THE ART OF\nSURPRISE",
+        "button": "SEE PROJECTS",
+        "desc": "패션과 음악 등 다양한 분야와의 협업을 통해\n누데이크만의 디저트와 전시를 선보입니다."
+      }
+    ],
+    "desc": "누데이크의 공간과 프로젝트를 통해 디저트 그 이상의 경험을 만나보세요"
+  },
+  "projects": {
+    "label": "06 / CREATIVE PROJECTS · SELECTED ARCHIVE",
+    "title": "PROJECT ARCHIVE",
+    "button": "EXPLORE ALL PROJECTS",
+    "closing": "NUDAKE / SELECTED PROJECTS",
+    "items": [
+      {
+        "name": "HAT SHOP",
+        "year": "2018",
+        "category": "EXHIBITION",
+        "desc": "모자의 형태를 재해석한 비밀 전시"
+      },
+      {
+        "name": "BIRTH CAKE",
+        "year": "2023",
+        "category": "DESSERT",
+        "desc": "먹을 수 있는 초콜릿 캔들을 올린 케이크"
+      },
+      {
+        "name": "NEWJEANS COLLAB",
+        "year": "2022",
+        "category": "COLLABORATION",
+        "desc": "토끼 캐릭터를 디저트로 풀어낸 OMG 프로젝트"
+      },
+      {
+        "name": "JENNIE COLLAB",
+        "year": "2024",
+        "category": "COLLABORATION",
+        "desc": "패션과 음악의 감각을 담은 디저트 컬렉션"
+      }
+    ]
+  },
+  "footer": {
+    "title": "STAY IN THE FANTASY",
+    "slogan": "MAKE NEW FANTASY",
+    "copy": "© NUDAKE",
+    "menus": [
+      "매장 안내",
+      "고객서비스",
+      "소셜 미디어"
+    ],
+    "email": "이메일 주소",
+    "subscribe": "구독하기",
+    "address": "㈜아이아이컴바인드 | 서울특별시 성동구 뚝섬로 433",
+    "privacy": "개인정보처리방침",
+    "terms": "이용약관",
+    "demo": "포트폴리오용 폼입니다. 이메일은 전송되지 않습니다."
+  },
+  "common": {
+    "prev": "이전 슬라이드",
+    "next": "다음 슬라이드",
+    "pause": "일시정지",
+    "play": "재생",
+    "open": "메뉴 열기",
+    "close": "메뉴 닫기",
+    "skip": "본문 바로가기",
+    "slide": "{{num}}번 슬라이드"
+  },
+  "header": {
+    "menus": [
+      "HOME",
+      "ABOUT NUDAKE",
+      "SIGNATURE DESSERT",
+      "TEAHOUSE",
+      "SPACE & PROJECTS",
+      "PROJECT ARCHIVE"
+    ],
+    "language": "한국어"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "hero": {
+    "eyebrow": "NUDAKE / BRAND WORLD",
+    "title": "MAKE NEW FANTASY",
+    "desc": "WHERE FASHION AND ART MEET DESSERT",
+    "button": "DISCOVER ARCHIVE",
+    "slides": [
+      {
+        "name": "PEAK"
+      },
+      {
+        "name": "SAINT HONORÉ NOIR"
+      },
+      {
+        "name": "NU BRÛLÉE"
+      }
+    ]
+  },
+  "about": {
+    "label": "02 / ABOUT NUDAKE",
+    "title": "DESSERT\nREIMAGINED",
+    "button": "OUR STORY",
+    "values": [
+      {
+        "name": "FORM",
+        "desc": "Form reimagined through an artistic lens"
+      },
+      {
+        "name": "FLAVOR",
+        "desc": "Flavors created through unexpected combinations"
+      },
+      {
+        "name": "SPACE",
+        "desc": "A space where objects and desserts come together"
+      }
+    ],
+    "subtitle": "Discovering new possibilities\nin dessert",
+    "desc": "Inspired by fashion and art, NUDAKE presents desserts in new forms and flavors, bringing unexpected delight to familiar moments."
+  },
+  "dessert": {
+    "label": "03 / SIGNATURE DESSERT",
+    "title": "DESSERT AS AN OBJECT",
+    "button": "VIEW ALL DESSERTS",
+    "items": [
+      {
+        "name": "PEAK",
+        "desc": "Rich matcha cream inside ink-black pastry"
+      },
+      {
+        "name": "PASTRY OBJECT",
+        "desc": "Pastry reimagined in a distinctive form"
+      },
+      {
+        "name": "TOMATO",
+        "desc": "Jelly combining strawberry and tomato"
+      },
+      {
+        "name": "PLAYFUL BITE",
+        "desc": "Dessert inspired by familiar foods"
+      }
+    ],
+    "desc": "A dessert collection that transforms familiar ingredients into new forms and flavors"
+  },
+  "campaign": {
+    "title": "BEYOND THE ORDINARY",
+    "projects": "VIEW PROJECTS",
+    "tea": "EXPLORE TEAHOUSE",
+    "tag": "NEW · DIFFERENT · CAKE",
+    "brand": "MAKE NEW FANTASY",
+    "desc": "A new sensation in the familiar moments of everyday life"
+  },
+  "tea": {
+    "label": "04 / NUDAKE TEAHOUSE",
+    "tagline": "AN EXHIBITION OF TASTE",
+    "prompt": "SELECT AN EXPERIENCE / 01—03",
+    "items": [
+      {
+        "tab": "SCENT",
+        "caption": "NUDAKE TEAHOUSE / SCENTED TEA DISPLAY",
+        "label": "01 / SCENTED TEA",
+        "title": "THE SCENT\nOF AN IMAGE",
+        "subtitle": "A tea collection inspired by images",
+        "desc": "Discover scented teas that translate imagined scenes into fragrance, paired with unexpected desserts."
+      },
+      {
+        "tab": "COLLECTION",
+        "caption": "NUDAKE TEAHOUSE / TEA COLLECTION",
+        "label": "02 / TEA COLLECTION",
+        "title": "A PALETTE\nOF TASTE",
+        "subtitle": "A tea collection of color and fragrance",
+        "desc": "Follow the colors and aromas of each cup to discover a new taste of your own."
+      },
+      {
+        "tab": "LOUNGE",
+        "caption": "NUDAKE TEAHOUSE / TEAHOUSE LOUNGE",
+        "label": "03 / TEA LOUNGE",
+        "title": "A NEW\nTEA RITUAL",
+        "subtitle": "When tea time becomes an exhibition",
+        "desc": "Fragrance, desserts and space transform an everyday tea ritual into an unfamiliar sensory experience."
+      }
+    ]
+  },
+  "space": {
+    "label": "05 / SPACE & PROJECTS",
+    "title": "A WORLD TO WALK INTO",
+    "items": [
+      {
+        "label": "01 / NUDAKE SPACE",
+        "title": "A NEW\nPERSPECTIVE",
+        "button": "EXPLORE SPACE",
+        "desc": "Artful objects and spatial design come together to suggest a new way to enjoy dessert."
+      },
+      {
+        "label": "02 / CREATIVE PROJECT",
+        "title": "THE ART OF\nSURPRISE",
+        "button": "SEE PROJECTS",
+        "desc": "Through collaborations across fashion and music, NUDAKE presents distinctive desserts and exhibitions."
+      }
+    ],
+    "desc": "Experience more than dessert through NUDAKE's spaces and creative projects"
+  },
+  "projects": {
+    "label": "06 / CREATIVE PROJECTS · SELECTED ARCHIVE",
+    "title": "PROJECT ARCHIVE",
+    "button": "EXPLORE ALL PROJECTS",
+    "closing": "NUDAKE / SELECTED PROJECTS",
+    "items": [
+      {
+        "name": "HAT SHOP",
+        "year": "2018",
+        "category": "EXHIBITION",
+        "desc": "A secret exhibition reimagining the form of hats"
+      },
+      {
+        "name": "BIRTH CAKE",
+        "year": "2023",
+        "category": "DESSERT",
+        "desc": "A cake topped with edible chocolate candles"
+      },
+      {
+        "name": "NEWJEANS COLLAB",
+        "year": "2022",
+        "category": "COLLABORATION",
+        "desc": "The OMG project transforms a rabbit character into dessert"
+      },
+      {
+        "name": "JENNIE COLLAB",
+        "year": "2024",
+        "category": "COLLABORATION",
+        "desc": "A dessert collection inspired by fashion and music"
+      }
+    ]
+  },
+  "footer": {
+    "title": "STAY IN THE FANTASY",
+    "slogan": "MAKE NEW FANTASY",
+    "copy": "© NUDAKE",
+    "menus": [
+      "Stores",
+      "Customer service",
+      "Social media"
+    ],
+    "email": "Email address",
+    "subscribe": "Subscribe",
+    "address": "IICOMBINED Co., Ltd. | 433 Ttukseom-ro, Seongdong-gu, Seoul",
+    "privacy": "Privacy policy",
+    "terms": "Terms of use",
+    "demo": "Portfolio demonstration only. No email is sent."
+  },
+  "common": {
+    "prev": "Previous slide",
+    "next": "Next slide",
+    "pause": "Pause",
+    "play": "Play",
+    "open": "Open menu",
+    "close": "Close menu",
+    "skip": "Skip to content",
+    "slide": "Slide {{num}}"
+  },
+  "header": {
+    "menus": [
+      "HOME",
+      "ABOUT NUDAKE",
+      "SIGNATURE DESSERT",
+      "TEAHOUSE",
+      "SPACE & PROJECTS",
+      "PROJECT ARCHIVE"
+    ],
+    "language": "English"
+  }
+}
