@@ -16,7 +16,13 @@ function App() {
     <a className="skip-link" href="#main">{t('common.skip')}</a>
     <Header />
     <main id="main">
-      <Hero /><About /><Dessert /><Campaign /><Teahouse /><Space /><Projects />
+      <Hero />
+      <About />
+      <Dessert />
+      <Campaign />
+      <Teahouse />
+      <Space />
+      <Projects />
     </main>
     <Footer />
   </>
