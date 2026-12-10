@@ -18,11 +18,11 @@ function App() {
     <main id="main">
       <Hero />
       <About />
-      <Dessert />
+      {/* <Dessert />
       <Campaign />
       <Teahouse />
       <Space />
-      <Projects />
+      <Projects /> */}
     </main>
     <Footer />
   </>

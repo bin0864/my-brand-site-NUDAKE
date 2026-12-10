@@ -1787,3 +1787,123 @@
     padding-top: 16px;
   }
 }
+
+.about-title-mask {
+  display: block;
+  overflow: hidden;
+}
+
+.about-title-line {
+  display: block;
+  transform: translateY(110%);
+  opacity: 0;
+}
+
+.about.is-visible .about-title-line {
+  animation: aboutTextReveal .9s
+    cubic-bezier(.19, 1, .22, 1) both;
+
+  animation-delay: calc(var(--line-index) * .15s);
+}
+
+.about .about-story {
+  opacity: 0;
+}
+
+.about.is-visible .about-story {
+  animation: aboutFadeIn .8s .25s ease both;
+}
+
+.about .about-cta {
+  opacity: 0;
+}
+
+.about.is-visible .about-cta {
+  animation: aboutFadeIn .7s .4s ease both;
+}
+
+.about .values {
+  opacity: 0;
+}
+
+.about.is-visible .values {
+  animation: aboutFadeIn .8s .5s ease both;
+}
+
+.about .value > span {
+  transition:
+    transform .35s ease,
+    opacity .35s ease;
+}
+
+.about .value > div {
+  transition: opacity .35s ease;
+}
+
+.about .value h3 {
+  transition: letter-spacing .35s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .about .values:has(.value:hover)
+  .value:not(:hover) > span,
+  .about .values:has(.value:hover)
+  .value:not(:hover) > div {
+    opacity: .48;
+  }
+
+  .about .value:hover > span {
+    transform: translateY(-4px);
+  }
+
+  .about .value:hover h3 {
+    letter-spacing: 1px;
+  }
+}
+
+@keyframes aboutTextReveal {
+  from {
+    opacity: 0;
+    transform: translateY(110%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes aboutFadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about .about-title-line,
+  .about .about-story,
+  .about .about-cta,
+  .about .values {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+
+  .about .value > span,
+  .about .value > div,
+  .about .value h3 {
+    transition: none;
+  }
+
+  .about .value:hover > span {
+    transform: none;
+  }
+
+  .about .value:hover h3 {
+    letter-spacing: normal;
+  }
+}
