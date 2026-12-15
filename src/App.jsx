@@ -19,10 +19,10 @@ function App() {
       <Hero />
       <About />
       <Dessert />
-      {/* <Campaign />
+      <Campaign />
       <Teahouse />
       <Space />
-      <Projects /> */}
+      {/* <Projects /> */}
     </main>
     <Footer />
   </>
