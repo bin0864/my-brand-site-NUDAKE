@@ -22,7 +22,7 @@ function App() {
       <Campaign />
       <Teahouse />
       <Space />
-      {/* <Projects /> */}
+      <Projects />
     </main>
     <Footer />
   </>
