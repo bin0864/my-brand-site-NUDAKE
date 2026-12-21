@@ -31,8 +31,12 @@ export default function Teahouse() {
     }
 
     e.preventDefault()
+
     setActive(next)
-    refs.current[next]?.focus()
+
+    refs.current[next]?.focus({
+      preventScroll: true
+    })
   }
 
   return (
@@ -44,6 +48,7 @@ export default function Teahouse() {
       <div className="inner">
 
         <div className="tea-header">
+
           <p className="eyebrow accent">
             {t('tea.label')}
           </p>
@@ -51,6 +56,7 @@ export default function Teahouse() {
           <p className="eyebrow">
             {t('tea.tagline')}
           </p>
+
         </div>
 
         <div className="tea-grid">
@@ -58,6 +64,7 @@ export default function Teahouse() {
           <figure className="tea-photo">
 
             <div className="tea-viewport">
+
               {teas.map((name, i) => (
                 <img
                   key={name}
@@ -69,9 +76,13 @@ export default function Teahouse() {
                   height="540"
                 />
               ))}
+
             </div>
 
-            <figcaption>
+            <figcaption
+              key={active}
+              className="tea-caption"
+            >
               {item.caption}
             </figcaption>
 
@@ -87,10 +98,14 @@ export default function Teahouse() {
               className="tea-tabs"
               role="tablist"
               aria-label={t('tea.label')}
+              style={{
+                '--tea-active': active
+              }}
             >
+
               {items.map((tab, i) => (
                 <button
-                  key={tab.tab}
+                  key={i}
                   type="button"
                   id={`tea-tab-${i}`}
                   ref={el => {
@@ -115,8 +130,10 @@ export default function Teahouse() {
                     <span>{number(i)}</span>
                     <span>{tab.tab}</span>
                   </span>
+
                 </button>
               ))}
+
             </div>
 
           </div>
@@ -130,21 +147,41 @@ export default function Teahouse() {
           >
             <span className="section-marker" />
 
-            <p className="eyebrow">
-              {item.label}
-            </p>
+            <div className="tea-detail-stack">
 
-            <h2>{item.title}</h2>
+              {items.map((detail, i) => (
+                <div
+                  key={i}
+                  className={`tea-detail-content ${
+                    active === i ? 'active' : ''
+                  }`}
+                  aria-hidden={active !== i}
+                >
+                  <p className="eyebrow">
+                    {detail.label}
+                  </p>
 
-            <h3>{item.subtitle}</h3>
+                  <h2>{detail.title}</h2>
 
-            <p className="tea-desc">
-              {item.desc}
-            </p>
+                  <h3>{detail.subtitle}</h3>
+
+                  <p className="tea-desc">
+                    {detail.desc}
+                  </p>
+
+                </div>
+              ))}
+
+            </div>
 
             <div className="tea-end">
-              <span>{number(active)} / 03</span>
+
+              <span>
+                {number(active)} / {String(items.length).padStart(2, '0')}
+              </span>
+
             </div>
+
           </div>
 
         </div>

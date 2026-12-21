@@ -1,9 +1,11 @@
 import { useTranslation } from 'react-i18next'
 import { image } from '../../data/assets'
 import Button from '../common/Button'
+import useReveal from '../../hooks/useReveal'
 
 export default function Campaign() {
   const { t } = useTranslation()
+  const { sectionRef, revealOnFocus } = useReveal()
 
   const backgroundImage = image(
     'campaign-beyond-the-ordinary.png'
@@ -11,15 +13,25 @@ export default function Campaign() {
 
   return (
     <section
+      ref={sectionRef}
       className="campaign"
       data-theme="dark"
-      style={{
-        backgroundImage: `url("${backgroundImage}")`
-      }}
+      onFocusCapture={revealOnFocus}
     >
+      <div
+        className="campaign-background"
+        aria-hidden="true"
+        style={{
+          backgroundImage: `url("${backgroundImage}")`
+        }}
+      />
+
       <div className="inner campaign-inner">
 
-        <div className="campaign-copy">
+        <div
+          className="campaign-copy"
+          data-reveal
+        >
 
           <h2>{t('campaign.title')}</h2>
 

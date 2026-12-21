@@ -2,33 +2,40 @@ import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import SectionTitle from '../common/SectionTitle'
 import { desserts, image, number } from '../../data/assets'
+import useReveal from '../../hooks/useReveal'
 
 export default function Dessert() {
   const { t } = useTranslation()
+  const { sectionRef, revealOnFocus } = useReveal()
 
   const [active, setActive] = useState(0)
+  const [direction, setDirection] = useState(1)
 
   const items = t('dessert.items', {
     returnObjects: true
   })
 
   const move = (n) => {
+    setDirection(n)
+
     setActive(prev =>
       (prev + n + items.length) % items.length
     )
   }
 
   const handleMouseEnter = (index) => {
-    if (window.matchMedia('(hover: hover)').matches) {
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
       setActive(index)
     }
   }
 
   return (
     <section
+      ref={sectionRef}
       className="section gray dessert"
       id="dessert"
       data-theme="light"
+      onFocusCapture={revealOnFocus}
     >
       <div className="inner">
 
@@ -45,12 +52,18 @@ export default function Dessert() {
           </a>
         </SectionTitle>
 
-        <div className="dessert-gallery">
+        <div
+          className="dessert-gallery"
+          data-reveal
+        >
           {items.map((item, i) => (
             <button
               key={item.name}
               type="button"
               className={`dessert-card ${active === i ? 'active' : ''}`}
+              style={{
+                '--reveal-index': i
+              }}
               aria-pressed={active === i}
               onMouseEnter={() => handleMouseEnter(i)}
               onFocus={() => setActive(i)}
@@ -77,7 +90,13 @@ export default function Dessert() {
           ))}
         </div>
 
-        <div className="dessert-mobile">
+        <div
+          className="dessert-mobile"
+          data-reveal
+          style={{
+            '--slide-offset': direction > 0 ? '18px' : '-18px'
+          }}
+        >
 
           <span className="dessert-number">
             {number(active)}
@@ -85,6 +104,8 @@ export default function Dessert() {
 
           <div className="dessert-mobile-photo">
             <img
+              key={active}
+              className="dessert-mobile-image"
               src={image(desserts[active] + '.png')}
               alt={items[active].name}
               width="436"
@@ -110,9 +131,18 @@ export default function Dessert() {
             </button>
           </div>
 
-          <div className="dessert-info">
-            <strong>{items[active].name}</strong>
-            <span>{items[active].desc}</span>
+          <div
+            className="dessert-info"
+            aria-live="polite"
+            aria-atomic="true"
+          >
+            <div
+              key={active}
+              className="dessert-mobile-copy"
+            >
+              <strong>{items[active].name}</strong>
+              <span>{items[active].desc}</span>
+            </div>
           </div>
 
         </div>

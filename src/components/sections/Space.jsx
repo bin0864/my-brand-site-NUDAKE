@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import SectionTitle from '../common/SectionTitle'
 import Button from '../common/Button'
@@ -6,13 +7,64 @@ import { image } from '../../data/assets'
 export default function Space() {
   const { t } = useTranslation()
 
+  const sectionRef = useRef(null)
+
+  const [visible, setVisible] = useState([])
+  const [motionReady, setMotionReady] = useState(false)
+
   const items = t('space.items', {
     returnObjects: true
   })
 
+  useEffect(() => {
+    if (
+      !sectionRef.current ||
+      !('IntersectionObserver' in window) ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    ) {
+      return
+    }
+
+    const features = sectionRef.current.querySelectorAll('.feature')
+
+    const observer = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return
+
+          const index = Number(entry.target.dataset.index)
+
+          setVisible(prev =>
+            prev.includes(index) ? prev : [...prev, index]
+          )
+
+          observer.unobserve(entry.target)
+        })
+      },
+      {
+        threshold: 0.15
+      }
+    )
+
+    setMotionReady(true)
+
+    features.forEach(feature => {
+      observer.observe(feature)
+    })
+
+    return () => observer.disconnect()
+  }, [])
+
+  const revealFeature = index => {
+    setVisible(prev =>
+      prev.includes(index) ? prev : [...prev, index]
+    )
+  }
+
   return (
     <section
-      className="section space"
+      ref={sectionRef}
+      className={`section space ${motionReady ? 'motion-ready' : ''}`}
       id="space"
       data-theme="dark"
     >
@@ -43,15 +95,23 @@ export default function Space() {
             return (
               <article
                 key={item.label}
-                className={`feature feature-${i}`}
+                data-index={i}
+                className={`feature feature-${i} ${
+                  visible.includes(i) ? 'is-visible' : ''
+                }`}
+                onFocusCapture={() => revealFeature(i)}
               >
-                <img
-                  src={image(imageName)}
-                  alt={item.label}
-                  width={imageWidth}
-                  height={imageHeight}
-                  loading="lazy"
-                />
+                <div className="feature-photo">
+
+                  <img
+                    src={image(imageName)}
+                    alt={item.label}
+                    width={imageWidth}
+                    height={imageHeight}
+                    loading="lazy"
+                  />
+
+                </div>
 
                 <div className="feature-copy">
 
@@ -64,7 +124,10 @@ export default function Space() {
                   <p>{item.desc}</p>
 
                   <Button href={link}>
-                    {item.button} ↗
+                    {item.button}
+                    <span className="feature-arrow" aria-hidden="true">
+                      ↗
+                    </span>
                   </Button>
 
                 </div>

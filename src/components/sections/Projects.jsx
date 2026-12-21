@@ -2,9 +2,11 @@ import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import SectionTitle from '../common/SectionTitle'
 import { image, projects, number } from '../../data/assets'
+import useReveal from '../../hooks/useReveal'
 
 export default function Projects() {
   const { t } = useTranslation()
+  const { sectionRef, revealOnFocus } = useReveal()
 
   const [active, setActive] = useState(0)
   const [flipped, setFlipped] = useState({})
@@ -26,9 +28,11 @@ export default function Projects() {
 
   return (
     <section
+      ref={sectionRef}
       className="section projects"
       id="projects"
       data-theme="light"
+      onFocusCapture={revealOnFocus}
     >
       <div className="inner">
 
@@ -45,11 +49,17 @@ export default function Projects() {
           </a>
         </SectionTitle>
 
-        <div className="project-grid">
+        <div
+          className="project-grid"
+          data-reveal
+        >
           {items.map((item, i) => (
             <article
               key={item.name}
               className="project-card"
+              style={{
+                '--reveal-index': i
+              }}
             >
               <button
                 type="button"
@@ -89,11 +99,17 @@ export default function Projects() {
           ))}
         </div>
 
-        <div className="project-accordion">
+        <div
+          className="project-accordion"
+          data-reveal
+        >
           {items.map((item, i) => (
             <article
               key={item.name}
               className="accordion-row"
+              style={{
+                '--reveal-index': i
+              }}
             >
               <button
                 type="button"
@@ -117,23 +133,33 @@ export default function Projects() {
 
               <div
                 id={`project-panel-${i}`}
-                hidden={active !== i}
+                className={`accordion-panel ${
+                  active === i ? 'is-open' : ''
+                }`}
+                role="region"
+                aria-label={item.name}
+                aria-hidden={active !== i}
+                inert={active !== i}
               >
-                <div className="accordion-body">
-                  <img
-                    src={image(projects[i] + '-default.png')}
-                    alt={item.name}
-                    width="384"
-                    height="360"
-                    loading="lazy"
-                  />
+                <div className="accordion-clip">
 
-                  <p className="project-meta">
-                    <span>{item.category}</span>
-                    <span>{item.year}</span>
-                  </p>
+                  <div className="accordion-body">
+                    <img
+                      src={image(projects[i] + '-default.png')}
+                      alt={item.name}
+                      width="384"
+                      height="360"
+                      loading="lazy"
+                    />
 
-                  <p>{item.desc}</p>
+                    <p className="project-meta">
+                      <span>{item.category}</span>
+                      <span>{item.year}</span>
+                    </p>
+
+                    <p>{item.desc}</p>
+                  </div>
+
                 </div>
               </div>
             </article>
