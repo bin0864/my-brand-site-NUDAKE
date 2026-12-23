@@ -40,14 +40,7 @@ export default function Projects() {
           className="archive-heading"
           label={t('projects.label')}
           title={t('projects.title')}
-        >
-          <a
-            className="text-link"
-            href="https://www.nudake.com/kr/ko/project"
-          >
-            {t('projects.button')} ↗
-          </a>
-        </SectionTitle>
+        />
 
         <div
           className="project-grid"

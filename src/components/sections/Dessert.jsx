@@ -46,7 +46,7 @@ export default function Dessert() {
         >
           <a
             className="text-link"
-            href="https://www.nudake.com/kr/ko"
+            href="#teahouse"
           >
             {t('dessert.button')} ↗
           </a>

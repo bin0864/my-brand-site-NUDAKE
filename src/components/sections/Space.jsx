@@ -89,7 +89,7 @@ export default function Space() {
             const imageHeight = isFirst ? 528 : 494
 
             const link = isFirst
-              ? 'https://www.nudake.com/kr/ko'
+              ? '#teahouse'
               : '#projects'
 
             return (

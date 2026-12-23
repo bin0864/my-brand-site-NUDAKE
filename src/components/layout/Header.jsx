@@ -314,7 +314,7 @@ export default function Header() {
 
           <div className="menu-footer">
 
-            <Language />
+            <Language direction="right" />
 
             <small>© NUDAKE</small>
 

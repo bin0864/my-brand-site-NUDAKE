@@ -22,7 +22,7 @@ const languages = [
   }
 ]
 
-export default function Language() {
+export default function Language({ direction = 'down' }) {
   const { i18n } = useTranslation()
 
   const [open, setOpen] = useState(false)
@@ -136,7 +136,7 @@ export default function Language() {
   return (
     <div
       ref={rootRef}
-      className={`lang ${open ? 'is-open' : ''}`}
+      className={`lang lang-${direction} ${open ? 'is-open' : ''}`}
       onBlur={handleBlur}
       onKeyDown={handleKeyDown}
     >
@@ -149,6 +149,11 @@ export default function Language() {
         aria-controls={dropdownId}
         onClick={() => setOpen(prev => !prev)}
       >
+        <span
+          className="lang-globe"
+          aria-hidden="true"
+        />
+
         <span>{current.label}</span>
 
         <span

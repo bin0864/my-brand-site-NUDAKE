@@ -13,9 +13,9 @@ export default function Footer() {
   })
 
   const links = [
-    'https://www.nudake.com/kr/ko',
-    'https://www.nudake.com/kr/ko',
-    'https://www.instagram.com/nudake/'
+    '#about',
+    '#space',
+    '#projects'
   ]
 
   const handleSubmit = (e) => {
@@ -49,8 +49,6 @@ export default function Footer() {
                 </a>
               ))}
             </div>
-
-            <Language />
 
           </div>
 
@@ -89,11 +87,17 @@ export default function Footer() {
 
         <div className="footer-legal">
 
-          <p>{t('footer.address')}</p>
+          <div className="footer-legal-copy">
 
-          <p>
-            {t('footer.privacy')} · {t('footer.terms')} | {t('footer.copy')}
-          </p>
+            <p>{t('footer.address')}</p>
+
+            <p>
+              {t('footer.privacy')} · {t('footer.terms')} | {t('footer.copy')}
+            </p>
+
+          </div>
+
+          <Language direction="up" />
 
         </div>
 
