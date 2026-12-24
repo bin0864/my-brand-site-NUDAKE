@@ -2,8 +2,8 @@
   "hero": {
     "eyebrow": "NUDAKE / BRAND WORLD",
     "title": "MAKE NEW FANTASY",
-    "desc": "WHERE FASHION AND ART MEET DESSERT",
-    "button": "DISCOVER ARCHIVE",
+    "desc": "ファッションとアートが出会うデザート",
+    "button": "プロジェクトを見る",
     "slides": [
       {
         "name": "PEAK"
@@ -18,19 +18,19 @@
   },
   "about": {
     "label": "02 / ABOUT NUDAKE",
-    "title": "DESSERT\nREIMAGINED",
-    "button": "OUR STORY",
+    "title": "デザートの\n再解釈",
+    "button": "デザートを見る",
     "values": [
       {
-        "name": "FORM",
+        "name": "フォルム",
         "desc": "芸術的な視点で再解釈したフォルム"
       },
       {
-        "name": "FLAVOR",
+        "name": "味わい",
         "desc": "新たな組み合わせから生まれる味わい"
       },
       {
-        "name": "SPACE",
+        "name": "空間",
         "desc": "オブジェとデザートが調和する空間"
       }
     ],
@@ -39,8 +39,8 @@
   },
   "dessert": {
     "label": "03 / SIGNATURE DESSERT",
-    "title": "DESSERT AS AN OBJECT",
-    "button": "VIEW ALL DESSERTS",
+    "title": "オブジェとしてのデザート",
+    "button": "ティーハウスを見る",
     "items": [
       {
         "name": "PEAK",
@@ -62,39 +62,39 @@
     "desc": "身近な素材を新しい形と味わいで表現したデザートコレクション"
   },
   "campaign": {
-    "title": "BEYOND THE ORDINARY",
-    "projects": "VIEW PROJECTS",
-    "tea": "EXPLORE TEAHOUSE",
+    "title": "日常のその先へ",
+    "projects": "プロジェクトを見る",
+    "tea": "ティーハウスを見る",
     "tag": "NEW · DIFFERENT · CAKE",
     "brand": "MAKE NEW FANTASY",
     "desc": "日常の何気ないひとときを、新しい感覚で"
   },
   "tea": {
     "label": "04 / NUDAKE TEAHOUSE",
-    "tagline": "AN EXHIBITION OF TASTE",
-    "prompt": "SELECT AN EXPERIENCE / 01—03",
+    "tagline": "味覚の展覧会",
+    "prompt": "体験を選ぶ / 01—03",
     "items": [
       {
-        "tab": "SCENT",
-        "caption": "NUDAKE TEAHOUSE / SCENTED TEA DISPLAY",
+        "tab": "香り",
+        "caption": "NUDAKE ティーハウス / センティッドティー展示",
         "label": "01 / SCENTED TEA",
-        "title": "THE SCENT\nOF AN IMAGE",
-        "subtitle": "イメージから着想を得たティーコレクション",
+        "title": "イメージから\n生まれる香り",
+        "subtitle": "想像を香りで表現したティーコレクション",
         "desc": "想像の情景を香りで表現したセンティッドティーと、新しいデザートのペアリングをお楽しみください。"
       },
       {
-        "tab": "COLLECTION",
-        "caption": "NUDAKE TEAHOUSE / TEA COLLECTION",
+        "tab": "コレクション",
+        "caption": "NUDAKE ティーハウス / ティーコレクション",
         "label": "02 / TEA COLLECTION",
-        "title": "A PALETTE\nOF TASTE",
+        "title": "彩り豊かな\n味覚のパレット",
         "subtitle": "色と香りで彩るティーコレクション",
         "desc": "一杯のお茶に広がる色と香りをたどり、自分の好みに合う新しい味わいを見つけてください。"
       },
       {
-        "tab": "LOUNGE",
-        "caption": "NUDAKE TEAHOUSE / TEAHOUSE LOUNGE",
+        "tab": "ラウンジ",
+        "caption": "NUDAKE ティーハウス / ラウンジ",
         "label": "03 / TEA LOUNGE",
-        "title": "A NEW\nTEA RITUAL",
+        "title": "新しい\nティータイム",
         "subtitle": "ティータイムが一つの展覧会になる",
         "desc": "香りとデザート、空間の体験が調和し、日常のティータイムを新たな感覚のひとときへと導きます。"
       }
@@ -102,18 +102,18 @@
   },
   "space": {
     "label": "05 / SPACE & PROJECTS",
-    "title": "A WORLD TO WALK INTO",
+    "title": "新しい世界へ",
     "items": [
       {
         "label": "01 / NUDAKE SPACE",
-        "title": "A NEW\nPERSPECTIVE",
-        "button": "EXPLORE SPACE",
+        "title": "新しい\n視点",
+        "button": "ティーハウスを見る",
         "desc": "感性豊かなオブジェと空間演出が調和し、デザートを楽しむ新しいスタイルを提案します。"
       },
       {
         "label": "02 / CREATIVE PROJECT",
-        "title": "THE ART OF\nSURPRISE",
-        "button": "SEE PROJECTS",
+        "title": "驚きの\nアート",
+        "button": "プロジェクトを見る",
         "desc": "ファッションや音楽など多様な分野とのコラボレーションを通じて、NUDAKEならではのデザートと展覧会を紹介します。"
       }
     ],
@@ -121,51 +121,53 @@
   },
   "projects": {
     "label": "06 / CREATIVE PROJECTS · SELECTED ARCHIVE",
-    "title": "PROJECT ARCHIVE",
-    "button": "EXPLORE ALL PROJECTS",
+    "title": "プロジェクトアーカイブ",
+    "button": "すべてのプロジェクトを見る",
     "closing": "NUDAKE / SELECTED PROJECTS",
     "items": [
       {
         "name": "HAT SHOP",
         "year": "2018",
-        "category": "EXHIBITION",
+        "category": "展覧会",
         "desc": "帽子のフォルムを再解釈したシークレット展示"
       },
       {
         "name": "BIRTH CAKE",
         "year": "2023",
-        "category": "DESSERT",
+        "category": "デザート",
         "desc": "食べられるチョコレートキャンドルをのせたケーキ"
       },
       {
         "name": "NEWJEANS COLLAB",
         "year": "2022",
-        "category": "COLLABORATION",
+        "category": "コラボレーション",
         "desc": "ウサギのキャラクターをデザートで表現したOMGプロジェクト"
       },
       {
         "name": "JENNIE COLLAB",
         "year": "2024",
-        "category": "COLLABORATION",
+        "category": "コラボレーション",
         "desc": "ファッションと音楽の感性を込めたデザートコレクション"
       }
     ]
   },
   "footer": {
-    "title": "STAY IN THE FANTASY",
+    "title": "新しいニュースをお届け",
     "slogan": "MAKE NEW FANTASY",
-    "copy": "© NUDAKE",
+    "copy": "制作 · Youngbin Lee",
     "menus": [
-      "店舗案内",
-      "カスタマーサービス",
-      "ソーシャルメディア"
+      "ブランド紹介",
+      "空間紹介",
+      "プロジェクト"
     ],
     "email": "メールアドレス",
     "subscribe": "登録する",
-    "address": "IICOMBINED Co., Ltd. | ソウル特別市 城東区 トゥクソム路433",
-    "privacy": "プライバシーポリシー",
-    "terms": "利用規約",
-    "demo": "ポートフォリオ用のフォームです。メールは送信されません。"
+    "company": "IICOMBINED Co., Ltd.",
+    "address": "ソウル特別市 城東区 トゥクソム路433",
+    "brandInfo": "ブランド情報",
+    "notice": "本サイトは非公式のリデザインポートフォリオであり、NUDAKEの公式サービスではありません。",
+    "formHint": "ポートフォリオ用のデモです。実際の登録は行われません。",
+    "demo": "入力内容を確認しました。メールは送信されていません。"
   },
   "common": {
     "prev": "前のスライド",
@@ -175,17 +177,19 @@
     "open": "メニューを開く",
     "close": "メニューを閉じる",
     "skip": "本文へ移動",
-    "slide": "スライド {{num}}"
+    "slide": "スライド {{num}}",
+    "videoProgress": "動画の再生進捗"
   },
   "header": {
     "menus": [
       "ホーム",
-      "NUDAKEについて",
+      "ブランド紹介",
       "シグネチャーデザート",
       "ティーハウス",
       "空間とプロジェクト",
-      "プロジェクトアーカイブ"
+      "プロジェクト一覧"
     ],
-    "language": "日本語"
+    "language": "日本語",
+    "navigation": "メインナビゲーション"
   }
 }

@@ -19,7 +19,7 @@
   "about": {
     "label": "02 / ABOUT NUDAKE",
     "title": "DESSERT\nREIMAGINED",
-    "button": "OUR STORY",
+    "button": "EXPLORE DESSERTS",
     "values": [
       {
         "name": "FORM",
@@ -40,7 +40,7 @@
   "dessert": {
     "label": "03 / SIGNATURE DESSERT",
     "title": "DESSERT AS AN OBJECT",
-    "button": "VIEW ALL DESSERTS",
+    "button": "EXPLORE TEAHOUSE",
     "items": [
       {
         "name": "PEAK",
@@ -107,13 +107,13 @@
       {
         "label": "01 / NUDAKE SPACE",
         "title": "A NEW\nPERSPECTIVE",
-        "button": "EXPLORE SPACE",
+        "button": "EXPLORE TEAHOUSE",
         "desc": "Artful objects and spatial design come together to suggest a new way to enjoy dessert."
       },
       {
         "label": "02 / CREATIVE PROJECT",
         "title": "THE ART OF\nSURPRISE",
-        "button": "SEE PROJECTS",
+        "button": "VIEW PROJECTS",
         "desc": "Through collaborations across fashion and music, NUDAKE presents distinctive desserts and exhibitions."
       }
     ],
@@ -154,18 +154,20 @@
   "footer": {
     "title": "STAY IN THE FANTASY",
     "slogan": "MAKE NEW FANTASY",
-    "copy": "© NUDAKE",
+    "copy": "Portfolio by Youngbin Lee",
     "menus": [
-      "Stores",
-      "Customer service",
-      "Social media"
+      "About NUDAKE",
+      "Space",
+      "Projects"
     ],
     "email": "Email address",
     "subscribe": "Subscribe",
-    "address": "IICOMBINED Co., Ltd. | 433 Ttukseom-ro, Seongdong-gu, Seoul",
-    "privacy": "Privacy policy",
-    "terms": "Terms of use",
-    "demo": "Portfolio demonstration only. No email is sent."
+    "company": "IICOMBINED Co., Ltd.",
+    "address": "433 Ttukseom-ro, Seongdong-gu, Seoul",
+    "brandInfo": "Brand information",
+    "notice": "This is an unofficial redesign portfolio, not an official NUDAKE service.",
+    "formHint": "Portfolio demo only. No subscription will be created.",
+    "demo": "Your entry was validated. No email was sent."
   },
   "common": {
     "prev": "Previous slide",
@@ -175,7 +177,8 @@
     "open": "Open menu",
     "close": "Close menu",
     "skip": "Skip to content",
-    "slide": "Slide {{num}}"
+    "slide": "Slide {{num}}",
+    "videoProgress": "Video progress"
   },
   "header": {
     "menus": [
@@ -186,6 +189,7 @@
       "SPACE & PROJECTS",
       "PROJECT ARCHIVE"
     ],
-    "language": "English"
+    "language": "English",
+    "navigation": "Main navigation"
   }
 }

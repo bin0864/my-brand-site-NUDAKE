@@ -3,6 +3,8 @@ import { useTranslation } from 'react-i18next'
 import Logo from '../common/Logo'
 import Language from '../common/Language'
 
+const links = ['#about', '#space', '#projects']
+
 export default function Footer() {
   const { t } = useTranslation()
 
@@ -12,13 +14,7 @@ export default function Footer() {
     returnObjects: true
   })
 
-  const links = [
-    '#about',
-    '#space',
-    '#projects'
-  ]
-
-  const handleSubmit = (e) => {
+  const handleSubmit = e => {
     e.preventDefault()
     setMessage(true)
   }
@@ -37,18 +33,21 @@ export default function Footer() {
 
             <Logo />
 
-            <p>{t('footer.slogan')}</p>
+            <p lang="en">{t('footer.slogan')}</p>
 
-            <div className="footer-links">
+            <nav
+              className="footer-links"
+              aria-label={t('header.navigation')}
+            >
               {menus.map((menu, i) => (
                 <a
-                  key={i}
+                  key={links[i]}
                   href={links[i]}
                 >
                   {menu}
                 </a>
               ))}
-            </div>
+            </nav>
 
           </div>
 
@@ -61,7 +60,9 @@ export default function Footer() {
               <input
                 type="email"
                 required
+                autoComplete="email"
                 aria-label={t('footer.email')}
+                aria-describedby="newsletter-hint"
                 placeholder={t('footer.email')}
                 onChange={handleChange}
               />
@@ -71,6 +72,13 @@ export default function Footer() {
               </button>
 
             </form>
+
+            <p
+              id="newsletter-hint"
+              className="newsletter-hint"
+            >
+              {t('footer.formHint')}
+            </p>
 
             {message && (
               <p
@@ -89,15 +97,25 @@ export default function Footer() {
 
           <div className="footer-legal-copy">
 
+            <p className="footer-company">
+              {t('footer.brandInfo')} · {t('footer.company')}
+            </p>
+
             <p>{t('footer.address')}</p>
 
-            <p>
-              {t('footer.privacy')} · {t('footer.terms')} | {t('footer.copy')}
+            <p className="footer-notice">
+              {t('footer.notice')}
             </p>
 
           </div>
 
-          <Language direction="up" />
+          <div className="footer-bottom">
+
+            <small>{t('footer.copy')}</small>
+
+            <Language direction="up" />
+
+          </div>
 
         </div>
 

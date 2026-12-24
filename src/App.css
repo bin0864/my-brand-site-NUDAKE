@@ -367,7 +367,7 @@
   min-height: 92px;
   border-bottom: 1px solid #41463f;
   display: grid;
-  grid-template-columns: 64px 1fr 36px;
+  grid-template-columns: 64px minmax(0, 1fr) 36px;
   align-items: center;
   gap: 20px;
   font: 700 48px/1.1 var(--serif);
@@ -385,6 +385,8 @@
 
 .menu-label {
   display: block;
+  min-width: 0;
+  overflow-wrap: anywhere;
   transition: transform .4s cubic-bezier(.19, 1, .22, 1), color .35s ease;
 }
 
@@ -484,6 +486,7 @@
 
 .menu-quick .cta-button {
   width: 218px;
+  white-space: nowrap;
 }
 
 .menu-footer {
@@ -491,7 +494,13 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 16px;
   color: #a6aba1;
+}
+
+.menu-footer small {
+  text-align: right;
+  overflow-wrap: anywhere;
 }
 
 .hero {
@@ -1531,16 +1540,22 @@
   font-size: 13px;
 }
 
+.newsletter-hint,
 .newsletter-status {
-  font-size: 12px;
+  font-size: 11px;
+  line-height: 1.6;
   color: #bec2b9;
   margin-top: 10px;
 }
 
+.newsletter-status {
+  color: var(--soft-white);
+}
+
 .footer-legal {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
   gap: 24px;
   border-top: 1px solid #41463f;
   padding-top: 24px;
@@ -1552,8 +1567,34 @@
 
 .footer-legal-copy {
   min-width: 0;
-  word-break: keep-all;
   overflow-wrap: anywhere;
+}
+
+.footer-company {
+  font-weight: 500;
+  color: var(--soft-white);
+}
+
+.footer-notice {
+  margin-top: 10px;
+  color: #a6aba1;
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.footer-bottom small {
+  font: 400 11px/1.5 var(--sans);
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.footer-bottom .lang {
+  flex-shrink: 0;
 }
 
 .hero .cta-button.outline,
@@ -1625,7 +1666,7 @@
   .menu-list a {
     min-height: 104px;
     font-size: 40px;
-    grid-template-columns: 44px 1fr 36px;
+    grid-template-columns: 44px minmax(0, 1fr) 36px;
   }
 
   .hero {
@@ -1878,7 +1919,7 @@
   .menu-list a {
     min-height: 68px;
     font-size: 23px;
-    grid-template-columns: 28px 1fr 22px;
+    grid-template-columns: 28px minmax(0, 1fr) 22px;
     gap: 8px;
   }
 
@@ -1891,11 +1932,21 @@
   }
 
   .menu-quick {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
+    gap: 10px;
     margin-block: 32px;
   }
 
   .menu-quick .cta-button {
-    width: 50%;
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding-inline: 8px;
+    font-size: clamp(.625rem, 2.8vw, .6875rem);
+    line-height: 1.2;
+    letter-spacing: 0;
+    white-space: nowrap;
   }
 
   .menu-footer {
@@ -2112,16 +2163,27 @@
     margin-block: 16px 28px;
   }
 
+  .campaign-copy {
+    width: 100%;
+    min-width: 0;
+  }
+
   .campaign-actions {
-    gap: 12px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
+    width: min(350px, 100%);
+    margin-inline: auto;
+    gap: 10px;
   }
 
   .campaign-actions .cta-button {
+    width: 100%;
     min-width: 0;
-    width: min(169px, calc((100vw - 52px) / 2));
-    min-height: 35px;
-    font-size: 10px;
-    padding-inline: 5px;
+    min-height: 44px;
+    font-size: clamp(.625rem, 2.8vw, .6875rem);
+    padding-inline: 8px;
+    letter-spacing: 0;
+    white-space: nowrap;
   }
 
   .campaign-meta {
@@ -2383,14 +2445,14 @@
   }
 
   .footer {
-    min-height: 400px;
-    padding-block: 32px;
+    min-height: 0;
+    padding-block: 32px 24px;
   }
 
   .footer-top {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 28px;
   }
 
   .footer-brand .logo img {
@@ -2399,8 +2461,15 @@
 
   .footer-links {
     font-size: 13px;
-    gap: 24px;
-    margin-block: 16px 8px;
+    column-gap: 20px;
+    row-gap: 10px;
+    margin-block: 16px 0;
+  }
+
+  .footer-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
   }
 
   .newsletter h2 {
@@ -2418,11 +2487,31 @@
   }
 
   .footer-legal {
-    align-items: flex-start;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    font-size: 12px;
+    line-height: 1.75;
+    margin-top: 24px;
+    padding-top: 18px;
+  }
+
+  .footer-bottom {
+    justify-content: space-between;
     gap: 12px;
+    border-top: 1px solid #41463f;
+    padding-top: 12px;
+  }
+
+  .footer-bottom small {
+    text-align: left;
+  }
+
+  .newsletter-hint {
     font-size: 11px;
-    margin-top: 20px;
-    padding-top: 16px;
+  }
+
+  .newsletter button {
+    white-space: nowrap;
   }
 }
 
@@ -2638,5 +2727,129 @@
   .lang-dropdown,
   .lang-option {
     transition: none;
+  }
+}
+
+html:is([lang="ko"], [lang="ja"]) :is(
+  .section-heading h2,
+  .about-grid h2,
+  .campaign-copy h2,
+  .tea-details h2,
+  .feature-copy h3,
+  .menu-label
+) {
+  font-family: var(--heading);
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -.025em;
+  overflow-wrap: anywhere;
+}
+
+html[lang="ko"] :is(
+  .section-heading h2,
+  .about-grid h2,
+  .campaign-copy h2,
+  .tea-details h2,
+  .feature-copy h3,
+  .menu-label
+) {
+  word-break: keep-all;
+}
+
+html[lang="ja"] :is(
+  .section-heading h2,
+  .about-grid h2,
+  .campaign-copy h2,
+  .tea-details h2,
+  .feature-copy h3,
+  .menu-label
+) {
+  word-break: normal;
+  line-break: strict;
+  letter-spacing: -.01em;
+}
+
+html:is([lang="ko"], [lang="ja"]) .section-heading h2,
+html:is([lang="ko"], [lang="ja"]) .campaign-copy h2 {
+  font-size: clamp(30px, 2.8vw, 52px);
+}
+
+html:is([lang="ko"], [lang="ja"]) .about-grid h2 {
+  font-size: clamp(36px, 3.1vw, 54px);
+}
+
+html:is([lang="ko"], [lang="ja"]) .tea-details h2,
+html:is([lang="ko"], [lang="ja"]) .feature-copy h3 {
+  font-size: clamp(28px, 2.2vw, 38px);
+}
+
+html:is([lang="ko"], [lang="ja"]) .menu-label {
+  font-size: clamp(32px, 2.85vw, 44px);
+}
+
+html:is([lang="ko"], [lang="ja"]) :is(.gnb a, .cta-button, .text-link) {
+  letter-spacing: 0;
+}
+
+html:is([lang="ko"], [lang="ja"]) .hero-copy p {
+  font-size: clamp(11px, .9vw, 15px);
+  letter-spacing: .04em;
+  line-height: 1.6;
+  padding-inline: 12px;
+}
+
+.lang-option[lang="ko"] {
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+.lang-option[lang="en"] {
+  font-family: 'DM Sans', sans-serif;
+}
+
+.lang-option[lang="ja"] {
+  font-family: 'Noto Sans JP', sans-serif;
+}
+
+html:is([lang="ko"], [lang="ja"]) .tea-tabs button {
+  letter-spacing: 0;
+  overflow-wrap: anywhere;
+}
+
+html:is([lang="ko"], [lang="ja"]) .feature-copy .cta-button {
+  max-width: 100%;
+}
+
+html:is([lang="ko"], [lang="ja"]) .project-meta {
+  letter-spacing: 0;
+}
+
+@media (max-width: 1199px) {
+  html:is([lang="ko"], [lang="ja"]) .menu-label {
+    font-size: clamp(26px, 3.2vw, 38px);
+  }
+}
+
+@media (max-width: 767px) {
+  html:is([lang="ko"], [lang="ja"]) .section-heading h2,
+  html:is([lang="ko"], [lang="ja"]) .campaign-copy h2 {
+    font-size: clamp(26px, 6.5vw, 32px);
+  }
+
+  html:is([lang="ko"], [lang="ja"]) .about-grid h2 {
+    font-size: clamp(30px, 7.5vw, 36px);
+  }
+
+  html:is([lang="ko"], [lang="ja"]) .tea-details h2,
+  html:is([lang="ko"], [lang="ja"]) .feature-copy h3 {
+    font-size: clamp(26px, 6.5vw, 30px);
+  }
+
+  html:is([lang="ko"], [lang="ja"]) .menu-label {
+    font-size: clamp(18px, 4.9vw, 23px);
+    line-height: 1.4;
+  }
+
+  html:is([lang="ko"], [lang="ja"]) .tea-tabs button {
+    font-size: 11px;
   }
 }

@@ -178,7 +178,7 @@ export default function Header() {
 
           <Logo light={!light} />
 
-          <nav className="desktop-nav">
+          <nav className="desktop-nav" aria-label={t('header.navigation')}>
 
             <ul className="gnb">
 
@@ -254,7 +254,7 @@ export default function Header() {
 
           </div>
 
-          <nav className="menu-list">
+          <nav className="menu-list" aria-label={t('header.navigation')}>
 
             <ul>
               {ids.map((id, i) => (
@@ -316,7 +316,7 @@ export default function Header() {
 
             <Language direction="right" />
 
-            <small>© NUDAKE</small>
+            <small>{t('footer.copy')}</small>
 
           </div>
 
@@ -325,3 +325,4 @@ export default function Header() {
     </>
   )
 }
+

@@ -2,8 +2,8 @@
   "hero": {
     "eyebrow": "NUDAKE / BRAND WORLD",
     "title": "MAKE NEW FANTASY",
-    "desc": "WHERE FASHION AND ART MEET DESSERT",
-    "button": "DISCOVER ARCHIVE",
+    "desc": "패션과 예술이 만나는 디저트",
+    "button": "프로젝트 보기",
     "slides": [
       {
         "name": "PEAK"
@@ -18,29 +18,29 @@
   },
   "about": {
     "label": "02 / ABOUT NUDAKE",
-    "title": "DESSERT\nREIMAGINED",
-    "button": "OUR STORY",
+    "title": "디저트의\n재해석",
+    "button": "디저트 둘러보기",
     "values": [
       {
-        "name": "FORM",
+        "name": "형태",
         "desc": "예술적 시선으로 재해석한 형태"
       },
       {
-        "name": "FLAVOR",
+        "name": "맛",
         "desc": "새로운 조합으로 완성한 맛"
       },
       {
-        "name": "SPACE",
+        "name": "공간",
         "desc": "오브제와 디저트가 어우러진 공간"
       }
     ],
-    "subtitle": "디저트의 새로운 가능성을\n발견하다",
+    "subtitle": "디저트가 가진 새로운 가능성을\n발견하다",
     "desc": "누데이크는 패션과 예술에서 영감을 받아\n새로운 형태와 맛의 디저트를 선보이며\n익숙한 일상에 낯선 즐거움을 더합니다."
   },
   "dessert": {
     "label": "03 / SIGNATURE DESSERT",
-    "title": "DESSERT AS AN OBJECT",
-    "button": "VIEW ALL DESSERTS",
+    "title": "오브제가 된 디저트",
+    "button": "티하우스 둘러보기",
     "items": [
       {
         "name": "PEAK",
@@ -62,39 +62,39 @@
     "desc": "익숙한 재료를 새로운 형태와 맛으로 풀어낸 디저트 컬렉션"
   },
   "campaign": {
-    "title": "BEYOND THE ORDINARY",
-    "projects": "VIEW PROJECTS",
-    "tea": "EXPLORE TEAHOUSE",
+    "title": "일상의 경계를 넘어",
+    "projects": "프로젝트 보기",
+    "tea": "티하우스 보기",
     "tag": "NEW · DIFFERENT · CAKE",
     "brand": "MAKE NEW FANTASY",
     "desc": "일상 속 익숙한 순간을 새로운 감각으로"
   },
   "tea": {
     "label": "04 / NUDAKE TEAHOUSE",
-    "tagline": "AN EXHIBITION OF TASTE",
-    "prompt": "SELECT AN EXPERIENCE / 01—03",
+    "tagline": "맛의 전시",
+    "prompt": "경험을 선택하세요 / 01—03",
     "items": [
       {
-        "tab": "SCENT",
-        "caption": "NUDAKE TEAHOUSE / SCENTED TEA DISPLAY",
+        "tab": "향",
+        "caption": "누데이크 티하우스 / 센티드 티 전시",
         "label": "01 / SCENTED TEA",
-        "title": "THE SCENT\nOF AN IMAGE",
-        "subtitle": "이미지에서 영감을 얻은 티 컬렉션",
+        "title": "이미지에서\n피어난 향",
+        "subtitle": "상상을 향으로 표현한 티 컬렉션",
         "desc": "상상 속 장면을 향으로 풀어낸 센티드 티와\n새로운 조합의 디저트 페어링을 경험해 보세요."
       },
       {
-        "tab": "COLLECTION",
-        "caption": "NUDAKE TEAHOUSE / TEA COLLECTION",
+        "tab": "컬렉션",
+        "caption": "누데이크 티하우스 / 티 컬렉션",
         "label": "02 / TEA COLLECTION",
-        "title": "A PALETTE\nOF TASTE",
+        "title": "다채로운\n맛의 팔레트",
         "subtitle": "색과 향으로 완성한 티 컬렉션",
         "desc": "차 한 잔에 담긴 다채로운 색과 향을 따라\n취향에 맞는 새로운 맛을 발견해 보세요."
       },
       {
-        "tab": "LOUNGE",
-        "caption": "NUDAKE TEAHOUSE / TEAHOUSE LOUNGE",
+        "tab": "라운지",
+        "caption": "누데이크 티하우스 / 라운지",
         "label": "03 / TEA LOUNGE",
-        "title": "A NEW\nTEA RITUAL",
+        "title": "새로운\n티타임",
         "subtitle": "티타임이 하나의 전시가 되다",
         "desc": "향과 디저트, 공간의 경험이 어우러져\n일상의 티타임을 낯선 감각의 새로운 순간으로 확장합니다."
       }
@@ -102,18 +102,18 @@
   },
   "space": {
     "label": "05 / SPACE & PROJECTS",
-    "title": "A WORLD TO WALK INTO",
+    "title": "새로운 세계로",
     "items": [
       {
         "label": "01 / NUDAKE SPACE",
-        "title": "A NEW\nPERSPECTIVE",
-        "button": "EXPLORE SPACE",
+        "title": "새로운\n시선",
+        "button": "티하우스 보기",
         "desc": "감각적인 오브제와 공간 연출이 어우러져\n디저트를 즐기는 새로운 방식을 제안합니다."
       },
       {
         "label": "02 / CREATIVE PROJECT",
-        "title": "THE ART OF\nSURPRISE",
-        "button": "SEE PROJECTS",
+        "title": "놀라움의\n예술",
+        "button": "프로젝트 보기",
         "desc": "패션과 음악 등 다양한 분야와의 협업을 통해\n누데이크만의 디저트와 전시를 선보입니다."
       }
     ],
@@ -121,51 +121,53 @@
   },
   "projects": {
     "label": "06 / CREATIVE PROJECTS · SELECTED ARCHIVE",
-    "title": "PROJECT ARCHIVE",
-    "button": "EXPLORE ALL PROJECTS",
+    "title": "프로젝트 아카이브",
+    "button": "전체 프로젝트 보기",
     "closing": "NUDAKE / SELECTED PROJECTS",
     "items": [
       {
         "name": "HAT SHOP",
         "year": "2018",
-        "category": "EXHIBITION",
+        "category": "전시",
         "desc": "모자의 형태를 재해석한 비밀 전시"
       },
       {
         "name": "BIRTH CAKE",
         "year": "2023",
-        "category": "DESSERT",
+        "category": "디저트",
         "desc": "먹을 수 있는 초콜릿 캔들을 올린 케이크"
       },
       {
         "name": "NEWJEANS COLLAB",
         "year": "2022",
-        "category": "COLLABORATION",
+        "category": "협업",
         "desc": "토끼 캐릭터를 디저트로 풀어낸 OMG 프로젝트"
       },
       {
         "name": "JENNIE COLLAB",
         "year": "2024",
-        "category": "COLLABORATION",
+        "category": "협업",
         "desc": "패션과 음악의 감각을 담은 디저트 컬렉션"
       }
     ]
   },
   "footer": {
-    "title": "STAY IN THE FANTASY",
+    "title": "새로운 소식을 만나보세요",
     "slogan": "MAKE NEW FANTASY",
-    "copy": "© NUDAKE",
+    "copy": "제작 · 이영빈",
     "menus": [
-      "매장 안내",
-      "고객서비스",
-      "소셜 미디어"
+      "브랜드 소개",
+      "공간 소개",
+      "프로젝트"
     ],
     "email": "이메일 주소",
     "subscribe": "구독하기",
-    "address": "㈜아이아이컴바인드 | 서울특별시 성동구 뚝섬로 433",
-    "privacy": "개인정보처리방침",
-    "terms": "이용약관",
-    "demo": "포트폴리오용 폼입니다. 이메일은 전송되지 않습니다."
+    "company": "㈜아이아이컴바인드",
+    "address": "서울특별시 성동구 뚝섬로 433",
+    "brandInfo": "브랜드 정보",
+    "notice": "이 사이트는 비공식 리디자인 포트폴리오이며 실제 NUDAKE 서비스가 아닙니다.",
+    "formHint": "포트폴리오용 데모입니다. 실제 구독은 이루어지지 않습니다.",
+    "demo": "입력 확인이 완료되었습니다. 이메일은 전송되지 않았습니다."
   },
   "common": {
     "prev": "이전 슬라이드",
@@ -175,17 +177,19 @@
     "open": "메뉴 열기",
     "close": "메뉴 닫기",
     "skip": "본문 바로가기",
-    "slide": "{{num}}번 슬라이드"
+    "slide": "{{num}}번 슬라이드",
+    "videoProgress": "영상 재생 진행률"
   },
   "header": {
     "menus": [
-      "HOME",
-      "ABOUT NUDAKE",
-      "SIGNATURE DESSERT",
-      "TEAHOUSE",
-      "SPACE & PROJECTS",
-      "PROJECT ARCHIVE"
+      "홈",
+      "브랜드 소개",
+      "시그니처 디저트",
+      "티하우스",
+      "공간과 프로젝트",
+      "프로젝트 아카이브"
     ],
-    "language": "한국어"
+    "language": "한국어",
+    "navigation": "주요 메뉴"
   }
 }

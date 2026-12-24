@@ -135,7 +135,7 @@ export default function Hero() {
 
         <div className="hero-copy">
 
-          <h1>{t('hero.title')}</h1>
+          <h1 lang="en">{t('hero.title')}</h1>
 
           <p>{t('hero.desc')}</p>
 
@@ -161,7 +161,7 @@ export default function Hero() {
           <div
             className="bar"
             role="progressbar"
-            aria-label="Video progress"
+            aria-label={t('common.videoProgress')}
             aria-valuemin={0}
             aria-valuemax={100}
             aria-valuenow={Math.round(progress * 100)}
