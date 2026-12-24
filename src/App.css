@@ -2853,3 +2853,13 @@ html:is([lang="ko"], [lang="ja"]) .project-meta {
     font-size: 11px;
   }
 }
+
+.footer-bottom {
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.footer-bottom .lang {
+  margin-left: auto;
+  flex-shrink: 0;
+}

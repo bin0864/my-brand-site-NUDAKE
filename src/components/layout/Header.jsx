@@ -316,8 +316,6 @@ export default function Header() {
 
             <Language direction="right" />
 
-            <small>{t('footer.copy')}</small>
-
           </div>
 
         </div>

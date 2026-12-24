@@ -62,7 +62,6 @@ export default function Footer() {
                 required
                 autoComplete="email"
                 aria-label={t('footer.email')}
-                aria-describedby="newsletter-hint"
                 placeholder={t('footer.email')}
                 onChange={handleChange}
               />
@@ -72,13 +71,6 @@ export default function Footer() {
               </button>
 
             </form>
-
-            <p
-              id="newsletter-hint"
-              className="newsletter-hint"
-            >
-              {t('footer.formHint')}
-            </p>
 
             {message && (
               <p
@@ -98,20 +90,14 @@ export default function Footer() {
           <div className="footer-legal-copy">
 
             <p className="footer-company">
-              {t('footer.brandInfo')} · {t('footer.company')}
+              {t('footer.company')}
             </p>
 
             <p>{t('footer.address')}</p>
 
-            <p className="footer-notice">
-              {t('footer.notice')}
-            </p>
-
           </div>
 
           <div className="footer-bottom">
-
-            <small>{t('footer.copy')}</small>
 
             <Language direction="up" />
 
